@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>E-commerce</title>
+</head>
+<body>
+<h1>Internet Store</h1>
+
+<div id="login-form">
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+    <button id="login-btn">Login</button>
+</div>
+
+<div id="order-form" style="display:none;">
+    <button id="item-1">Add Book</button>
+    <button id="submit-order">Create Order</button>
+</div>
+
+<div id="order-confirmation" style="display:none; color:green;">
+    Order created successfully!
+</div>
+
+<script>
+    document.getElementById('login-btn').onclick = () => {
+        document.getElementById('login-form').style.display = 'none';
+        document.getElementById('order-form').style.display = 'block';
+    };
+
+    document.getElementById('item-1').onclick = () => {
+        // Здесь можно было бы делать реальный запрос к API
+    };
+
+    document.getElementById('submit-order').onclick = () => {
+        document.getElementById('order-confirmation').style.display = 'block';
+    };
+</script>
+</body>
+</html>
